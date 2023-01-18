@@ -32,6 +32,10 @@ The header is **32 bytes** long.
 | **0** | Day |
 | **1** | Night |
 
+## Notes from Yellowberry *(historical reference)*
+
+[Google Docs Link](https://docs.google.com/document/d/1W8TvnOuQHVJPWumpz2AmZhxrYMDFgVP-vgKqvh1JkdI/edit?usp=sharing)
+
 ## Notes from kbios *(historical reference)*
 
 ```
